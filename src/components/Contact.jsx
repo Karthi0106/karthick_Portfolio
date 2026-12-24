@@ -234,7 +234,7 @@ const Contact = () => {
           </p>
 
           <a
-            href="#hero"
+            href="#home"
             className="text-gray-400 hover:text-purple-400"
           >
             Back to Top ↑
