@@ -108,7 +108,8 @@ useEffect(() => {
           <div className="flex flex-wrap gap-4 mt-9">
             <a
               href="/Karthick_Resume.pdf"
-              download
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-purple-600 to-blue-600 text-white font-semibold hover:scale-105 transition"
             >
               <Download size={18} />
